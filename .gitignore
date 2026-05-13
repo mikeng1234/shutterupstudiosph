@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build output
+.next/
+out/
+build/
+dist/
+
+# next.js
+next-env.d.ts
+*.tsbuildinfo
+
+# environment variables
+.env
+.env.local
+.env*.local
+
+# testing & coverage
+coverage/
+
+# vercel
+.vercel/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.idea/
+.vscode/
+
+# review artifacts (local-only)
+.standards-review/
+
+# misc
+.cache/
