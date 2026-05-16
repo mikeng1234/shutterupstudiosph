@@ -255,20 +255,15 @@ export function AboutSection() {
           </h2>
           <div className="mt-6 space-y-5 leading-relaxed text-neutral-300">
             <p>
-              At Shutter UP Studios, we believe life&rsquo;s most beautiful
-              chapters aren&rsquo;t just seen — they&rsquo;re felt. Our
-              mission is to transform your fleeting minutes into a legacy of
-              visual stories. Under the creative direction of AJ Manabat, our
-              team approaches every celebration with a blend of technical
-              precision and genuine wonder.
+              We believe life&rsquo;s most beautiful chapters should be felt,
+              not just seen. Led by creative director AJ Manabat, our team
+              blends technical precision with genuine wonder to turn your
+              moments into a visual legacy.
             </p>
             <p>
-              Whether it&rsquo;s the quiet intimacy of an engagement or the
-              vibrant energy of a family adventure, we bring an attentive eye
-              and a passionate heart to everything we do. We don&rsquo;t just
-              show up to your event; we immerse ourselves in your joy to
-              ensure every smile and every tear is preserved with the care it
-              deserves.
+              We immerse ourselves in your joy. From quiet engagements to
+              vibrant family adventures, we ensure every smile and tear is
+              preserved with the care it deserves.
             </p>
           </div>
           <Link

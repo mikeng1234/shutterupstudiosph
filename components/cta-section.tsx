@@ -91,14 +91,12 @@ export function CtaSection() {
           <div className="mt-6 max-w-xl space-y-5 text-neutral-300 leading-relaxed">
             <p>
               The journey to preserving your life&rsquo;s most beautiful
-              chapters begins with a single hello. Whether you have a clear
-              vision or just a date on the calendar, we&rsquo;re here to help
-              you turn those passing seconds into a lifetime of treasures.
+              chapters begins with a single hello. Let&rsquo;s turn those
+              passing seconds into a lifetime of treasures.
             </p>
             <p>
-              Based in San Fernando, we are ready to capture your story
-              wherever it unfolds. Reach out today to check our availability;
-              we&rsquo;ll get back to you with a custom quote within 24 hours.
+              Based in San Fernando, available worldwide. Reach out today for
+              a custom quote within 24 hours.
             </p>
           </div>
           <div className="mt-10">
@@ -124,8 +122,8 @@ export function CtaSection() {
             Let&rsquo;s start the conversation.
           </h3>
           <p className="mt-4 text-sm leading-relaxed text-neutral-300">
-            Tell us about your event, your vision, or the moments you never
-            want to forget. We can&rsquo;t wait to help you make them timeless.
+            Tell us about your vision, your event, or the moments you want to
+            keep forever. We can&rsquo;t wait to make them timeless.
           </p>
 
           <form onSubmit={handleSubmit} className="mt-8 space-y-3">
@@ -230,7 +228,7 @@ export function CtaSection() {
 
             <p className="pt-1 text-center text-[11px] leading-relaxed text-neutral-400">
               By sending this form, you agree to be contacted by Shutter UP
-              Studios about your inquiry. We won&rsquo;t share your details.
+              Studios regarding your inquiry. Your privacy is safe with us.
             </p>
 
             <div className="min-h-[1.25rem] pt-1 text-center text-xs" aria-live="polite">

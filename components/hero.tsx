@@ -70,17 +70,13 @@ export function Hero() {
               className="mt-6 max-w-xl space-y-4 text-sm leading-relaxed text-white/90 sm:text-base"
             >
               <p>
-                Life is made of fleeting seconds — the quiet glances, the
-                shared laughter, and the tears that tell your story. At
-                Shutter UP Studios, we believe these moments deserve to be
-                timeless.
+                Life is made of fleeting seconds. At Shutter UP Studios, we
+                make them timeless.
               </p>
               <p>
-                From life&rsquo;s biggest celebrations to your most personal
-                milestones, we don&rsquo;t just record events; we preserve the
-                soul and essence of your journey. Through our lens, your
-                memories become simple, beautiful treasures to hold onto
-                forever.
+                From grand celebrations to intimate milestones, we don&rsquo;t
+                just record events—we preserve the soul of your journey in
+                beautiful, timeless treasures.
               </p>
             </motion.div>
             <motion.div
