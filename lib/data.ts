@@ -430,49 +430,49 @@ export const services: Service[] = [
   {
     id: "s1",
     tag: "Signature",
-    title: "Weddings",
+    title: "Full-Day Coverage",
     description:
-      "Full-day coverage with two photographers, an heirloom album, and a hand-edited gallery delivered within 4 weeks.",
+      "Two photographers, an heirloom album, and a hand-edited gallery delivered within 4 weeks.",
     priceFrom: "From ₱85,000",
   },
   {
     id: "s2",
     tag: "Intimate",
-    title: "Engagement & Pre-nup",
+    title: "Storytelling Session",
     description:
-      "A 3-hour storytelling session on location of your choice. Includes 60+ retouched images and a custom slideshow.",
+      "A 3-hour on-location session including 60+ retouched images and a custom slideshow.",
     priceFrom: "From ₱25,000",
   },
   {
     id: "s3",
     tag: "Personal",
-    title: "Portraits & Family",
+    title: "Portrait Sessions",
     description:
-      "Editorial-style portrait sessions for individuals, couples, and families. Studio or outdoor.",
+      "Editorial-style portraits for individuals, couples, and families (studio or outdoor).",
     priceFrom: "From ₱18,000",
   },
   {
     id: "s4",
     tag: "Brand",
-    title: "Commercial & Editorial",
+    title: "Commercial & Lifestyle",
     description:
-      "Lifestyle and product photography for brands, hotels, and editorial features.",
+      "Premium brand, hotel, and product photography for editorial features.",
     priceFrom: "On request",
   },
   {
     id: "s5",
     tag: "Milestones",
-    title: "Events & Debuts",
+    title: "Events & Celebrations",
     description:
-      "Birthdays, debuts, and corporate gatherings — documented with editorial discretion.",
+      "Birthdays, debuts, and corporate gatherings documented with editorial discretion.",
     priceFrom: "From ₱35,000",
   },
   {
     id: "s6",
     tag: "Heirloom",
-    title: "Albums & Prints",
+    title: "Heirloom Prints",
     description:
-      "Italian-bound albums, framed fine-art prints, and archival USB heirloom boxes.",
+      "Italian-bound albums, framed fine-art prints, and archival USB boxes.",
     priceFrom: "From ₱8,500",
   },
 ];
@@ -481,7 +481,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "t1",
     quote:
-      "They didn't just take photos — they preserved the way our wedding day actually felt. Every detail, every glance.",
+      "They didn't just take photos—they preserved the way our wedding day actually felt. Every detail, every glance.",
     name: "Carla & Miguel",
     event: "Wedding, Tagaytay",
   },
@@ -495,7 +495,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "t3",
     quote:
-      "Worth every peso. Our family portraits feel like art — not snapshots.",
+      "Worth every peso. Our family portraits feel like art—not snapshots.",
     name: "The Dela Cruz Family",
     event: "Family Portraits",
   },
